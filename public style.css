@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  background: black;
+  color: #00ffff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 10px;
+}
+
+canvas {
+  display: block;
+  margin: auto;
+}
+
+#chat {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  padding: 5px;
+}
+
+#chat input {
+  width: 60%;
+  padding: 5px;
+  }
+  #chat input {
+  width: 60%;
+  padding: 5px;
+}
+
+#chat button {
+  padding: 5px 10px;
+}
+
+#messages {
+  max-height: 120px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+  
+  

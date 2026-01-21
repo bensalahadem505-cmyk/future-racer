@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Future Racer Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🏎️ Future Racer Online</h1>
+<p>Everyone on this website plays together</p>
+
+<canvas id="game"></canvas>
+
+<div id="chat">
+  <input id="msg" type="text" placeholder="Type message..." />
+  <button onclick="sendMsg()">Send</button>
+  <div id="messages"></div>
+</div>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
